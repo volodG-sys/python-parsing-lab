@@ -1,0 +1,6 @@
+lxml
+xmltodict
+jsonschema
+pyyaml
+ruamel.yaml
+pandas
