@@ -1,0 +1,7 @@
+{
+  "users": [
+    {"id":1,"name":"Alice","roles":["admin","dev"],"profile":{"email":"alice@example.com","age":30}},
+    {"id":2,"name":"Bob","roles":["dev"],"profile":{"email":"bob@example.com","age":28}},
+    {"id":3,"name":"Carol","roles":[],"profile":{"email":"carol@example.com","age":35}}
+  ]
+}

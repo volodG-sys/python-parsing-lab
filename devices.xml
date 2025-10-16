@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network xmlns="http://example.com/network" xmlns:hw="http://example.com/hw">
+  <site id="s1" name="Main Campus">
+    <device id="d1" type="router" hw:vendor="Cisco">
+      <hostname>rtr-core-01</hostname>
+      <interfaces>
+        <intf name="Gig0/0" ipv4="10.0.0.1/24" enabled="true" speed="1000"/>
+        <intf name="Gig0/1" ipv4="10.0.1.1/24" enabled="false" speed="100"/>
+      </interfaces>
+    </device>
+  </site>
+</network>

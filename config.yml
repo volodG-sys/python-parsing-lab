@@ -1,0 +1,8 @@
+defaults: &defaults
+  retries: 3
+  timeout: 30
+services:
+  web:
+    <<: *defaults
+    host: web01.example.com
+    ports: [80,443]
